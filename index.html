@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IS GROUP 6</title>
+  <meta name="description" content="IS Group 6 group project website with all group members and their ID numbers.">
+  <meta name="theme-color" content="#1e3a8a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <!-- Fonts: Space Grotesk (headings) and DM Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>IS GROUP 6</h1>
+    <p>Group project website</p>
+    <span class="badge">10 members</span>
+  </header>
+
+  <main class="members">
+
+    <!-- Title and search box -->
+    <div class="toolbar">
+      <div>
+        <h2>Meet the group</h2>
+        <p class="count" id="count" aria-live="polite">Showing 10 of 10</p>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search by name or ID" aria-label="Search members by name or ID">
+    </div>
+
+    <!-- One card per member -->
+    <section class="grid" id="grid">
+      <article class="card" data-search="patricia kafui gozo 10338214">
+        <div class="avatar" aria-hidden="true">PG</div>
+        <div class="info"><p class="name">Patricia Kafui Gozo</p><p class="id">ID: 10338214</p></div>
+        <button class="copy" type="button" data-id="10338214" aria-label="Copy ID 10338214 for Patricia Kafui Gozo">Copy ID</button>
+      </article>
+      <article class="card" data-search="gideon asokwa addae 10338240">
+        <div class="avatar" aria-hidden="true">GA</div>
+        <div class="info"><p class="name">Gideon Asokwa Addae</p><p class="id">ID: 10338240</p></div>
+        <button class="copy" type="button" data-id="10338240" aria-label="Copy ID 10338240 for Gideon Asokwa Addae">Copy ID</button>
+      </article>
+      <article class="card" data-search="anita eddison fugah 10343666">
+        <div class="avatar" aria-hidden="true">AF</div>
+        <div class="info"><p class="name">Anita Eddison Fugah</p><p class="id">ID: 10343666</p></div>
+        <button class="copy" type="button" data-id="10343666" aria-label="Copy ID 10343666 for Anita Eddison Fugah">Copy ID</button>
+      </article>
+      <article class="card" data-search="clara akweley ayi 10341063">
+        <div class="avatar" aria-hidden="true">CA</div>
+        <div class="info"><p class="name">Clara Akweley Ayi</p><p class="id">ID: 10341063</p></div>
+        <button class="copy" type="button" data-id="10341063" aria-label="Copy ID 10341063 for Clara Akweley Ayi">Copy ID</button>
+      </article>
+      <article class="card" data-search="amoako ohene yvonne 10346660">
+        <div class="avatar" aria-hidden="true">AY</div>
+        <div class="info"><p class="name">Amoako Ohene Yvonne</p><p class="id">ID: 10346660</p></div>
+        <button class="copy" type="button" data-id="10346660" aria-label="Copy ID 10346660 for Amoako Ohene Yvonne">Copy ID</button>
+      </article>
+      <article class="card" data-search="bright adarkwa 10343223">
+        <div class="avatar" aria-hidden="true">BA</div>
+        <div class="info"><p class="name">Bright Adarkwa</p><p class="id">ID: 10343223</p></div>
+        <button class="copy" type="button" data-id="10343223" aria-label="Copy ID 10343223 for Bright Adarkwa">Copy ID</button>
+      </article>
+      <article class="card" data-search="ofori kwadwo tutu 10341032">
+        <div class="avatar" aria-hidden="true">OT</div>
+        <div class="info"><p class="name">Ofori Kwadwo Tutu</p><p class="id">ID: 10341032</p></div>
+        <button class="copy" type="button" data-id="10341032" aria-label="Copy ID 10341032 for Ofori Kwadwo Tutu">Copy ID</button>
+      </article>
+      <article class="card" data-search="randy mantey 10341066">
+        <div class="avatar" aria-hidden="true">RM</div>
+        <div class="info"><p class="name">Randy Mantey</p><p class="id">ID: 10341066</p></div>
+        <button class="copy" type="button" data-id="10341066" aria-label="Copy ID 10341066 for Randy Mantey">Copy ID</button>
+      </article>
+      <article class="card" data-search="obeng pearl afia 10357580">
+        <div class="avatar" aria-hidden="true">OA</div>
+        <div class="info"><p class="name">Obeng Pearl Afia</p><p class="id">ID: 10357580</p></div>
+        <button class="copy" type="button" data-id="10357580" aria-label="Copy ID 10357580 for Obeng Pearl Afia">Copy ID</button>
+      </article>
+      <article class="card" data-search="lisa wieba dadzie 10346900">
+        <div class="avatar" aria-hidden="true">LD</div>
+        <div class="info"><p class="name">Lisa Wieba Dadzie</p><p class="id">ID: 10346900</p></div>
+        <button class="copy" type="button" data-id="10346900" aria-label="Copy ID 10346900 for Lisa Wieba Dadzie">Copy ID</button>
+      </article>
+    </section>
+
+    <p class="empty" id="empty" hidden>No member matches your search.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 IS Group 6</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Search: show only the cards that match the typed name or ID
+    const cards = document.querySelectorAll(".card");
+    const search = document.getElementById("search");
+    const count = document.getElementById("count");
+    const empty = document.getElementById("empty");
+
+    search.addEventListener("input", () => {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const match = card.dataset.search.includes(q);
+        card.hidden = !match;
+        if (match) shown++;
+      });
+      count.textContent = "Showing " + shown + " of " + cards.length;
+      empty.hidden = shown !== 0;
+    });
+
+    // Copy ID button: copies the ID number and shows a short message
+    const toast = document.getElementById("toast");
+    let timer;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
+    document.querySelectorAll(".copy").forEach(button => {
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(button.dataset.id);
+          showToast("Copied " + button.dataset.id);
+        } catch (error) {
+          showToast("Could not copy. Select the ID and copy it.");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
